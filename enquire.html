@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Enquire — ZKJ VERSE</title>
+  <meta name="description" content="Enquire about a work by ZKJ VERSE.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://system.zkjverse.com/enquire">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ZKJ VERSE">
+  <meta property="og:title" content="Enquire — ZKJ VERSE">
+  <meta property="og:description" content="Enquire about a work by ZKJ VERSE.">
+  <meta property="og:url" content="https://system.zkjverse.com/enquire">
+  <meta property="og:image" content="https://system.zkjverse.com/assets/verse/office-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/brand/zkjverse-mark-gold.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;500&family=Inter:wght@400;500&family=Noto+Kufi+Arabic:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#000;--panel:#05070D;--line:#2a2412;--gold:#D4AF37;--soft:#EAD9A6;--text:#e9e6dc;--mute:#9a9484;--teal:#00B4B4;--err:#e0806a;color-scheme:dark}
+    *{box-sizing:border-box}
+    html{background:var(--bg)}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+    [dir=rtl] body{font-family:'IBM Plex Sans Arabic',Inter,system-ui,sans-serif}
+    .wrap{max-width:560px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0 26px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--gold);text-decoration:none;font-family:Cinzel,Georgia,serif;letter-spacing:.24em;font-size:15px}
+    .brand img{width:30px;height:30px;display:block}
+    .lang{background:none;border:1px solid var(--line);color:var(--soft);padding:10px 14px;min-height:44px;font:inherit;font-size:14px;cursor:pointer;border-radius:0}
+    .lang:hover,.lang:focus-visible{border-color:var(--gold);outline:none}
+    h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:clamp(26px,7vw,34px);letter-spacing:.06em;line-height:1.2;color:var(--gold);margin:8px 0 10px;text-wrap:balance}
+    [dir=rtl] h1{font-family:'Noto Kufi Arabic','IBM Plex Sans Arabic',sans-serif;letter-spacing:0;font-weight:500}
+    .sub{color:var(--mute);margin:0 0 28px}
+    .rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:0 0 26px;opacity:.6}
+    [dir=rtl] .rule{background:linear-gradient(270deg,var(--gold),transparent)}
+    label{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:0 0 8px}
+    [dir=rtl] label{letter-spacing:0;font-size:14px}
+    .f{margin:0 0 20px}
+    input,textarea{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--text);font:inherit;font-size:16px;padding:14px;border-radius:0;-webkit-appearance:none;appearance:none}
+    textarea{min-height:140px;resize:vertical}
+    input:focus,textarea:focus{outline:none;border-color:var(--gold)}
+    input[name=work]{color:var(--gold);letter-spacing:.06em}
+    .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+    button.send{width:100%;background:transparent;border:1px solid var(--gold);color:var(--gold);font-family:Cinzel,Georgia,serif;letter-spacing:.24em;font-size:15px;padding:18px;min-height:56px;cursor:pointer;border-radius:0;transition:background .2s,color .2s}
+    [dir=rtl] button.send{font-family:'Noto Kufi Arabic',sans-serif;letter-spacing:0;font-size:16px}
+    button.send:hover,button.send:focus-visible{background:var(--gold);color:#000;outline:none}
+    button.send[disabled]{opacity:.5;cursor:default}
+    .msg{min-height:24px;margin:16px 0 0;font-size:15px}
+    .msg.err{color:var(--err)}
+    .done{border:1px solid var(--gold);padding:28px 22px;text-align:center}
+    .done h2{font-family:Cinzel,Georgia,serif;font-weight:400;color:var(--gold);letter-spacing:.08em;font-size:22px;margin:0 0 10px}
+    [dir=rtl] .done h2{font-family:'Noto Kufi Arabic',sans-serif;letter-spacing:0}
+    .done p{margin:0 0 22px;color:var(--text)}
+    .back{display:inline-block;color:var(--gold);border:1px solid var(--gold);padding:14px 24px;text-decoration:none;font-size:13px;letter-spacing:.2em}
+    [dir=rtl] .back{letter-spacing:0;font-size:15px}
+    footer{margin-top:34px;color:var(--mute);font-size:13px;text-align:center}
+    [hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/office" aria-label="ZKJ VERSE"><img src="/assets/brand/zkjverse-mark-gold.svg" alt=""><span>ZKJ VERSE</span></a>
+      <button class="lang" type="button" id="lang"></button>
+    </header>
+    <main>
+      <h1 data-t="title"></h1>
+      <p class="sub" data-t="sub"></p>
+      <div class="rule"></div>
+      <form id="form" novalidate>
+        <div class="f"><label for="work" data-t="work"></label><input id="work" name="work" maxlength="80" autocomplete="off" dir="auto"></div>
+        <div class="f"><label for="name" data-t="name"></label><input id="name" name="name" maxlength="120" autocomplete="name" required dir="auto"></div>
+        <div class="f"><label for="email" data-t="email"></label><input id="email" name="email" type="email" inputmode="email" maxlength="160" autocomplete="email" required dir="ltr"></div>
+        <div class="f"><label for="country" data-t="country"></label><input id="country" name="country" maxlength="80" autocomplete="country-name" dir="auto"></div>
+        <div class="f"><label for="message" data-t="message"></label><textarea id="message" name="message" maxlength="3800" dir="auto"></textarea></div>
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="send" type="submit" data-t="send"></button>
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+      </form>
+      <div class="done" id="done" hidden>
+        <h2 data-t="okTitle"></h2>
+        <p data-t="ok"></p>
+        <a class="back" href="/office" data-t="back"></a>
+      </div>
+    </main>
+    <footer>ZKJ VERSE</footer>
+  </div>
+  <script>
+  (function () {
+    var ENDPOINT = 'https://usucmdjupfjuchfxnxpz.supabase.co/functions/v1/site-enquiry';
+    var T = {
+      en: { title: 'Enquire about a work', sub: 'Tell us which work caught your eye. We reply personally, by email.', work: 'The work', name: 'Your name', email: 'Email', country: 'Country', message: 'Your message', send: 'Send enquiry', sending: 'Sending…', okTitle: 'Thank you', ok: 'Your enquiry has arrived. We will reply to your email soon.', back: 'Back to The Office', invalid: 'Please write your name and a valid email.', many: 'Too many enquiries from this email today. Please try again tomorrow.', fail: 'It could not be sent. Please try again in a moment.', other: 'العربية', doc: 'Enquire — ZKJ VERSE' },
+      ar: { title: 'استفسر عن عمل فني', sub: 'أخبرنا أي عمل لفت نظرك، ونرد عليك شخصياً عبر البريد الإلكتروني.', work: 'العمل الفني', name: 'الاسم', email: 'البريد الإلكتروني', country: 'البلد', message: 'رسالتك', send: 'أرسل الاستفسار', sending: 'جارٍ الإرسال…', okTitle: 'شكراً لك', ok: 'وصلنا استفسارك، وسنرد عليك قريباً عبر بريدك الإلكتروني.', back: 'العودة إلى المكتب', invalid: 'اكتب اسمك وبريداً إلكترونياً صحيحاً.', many: 'وصلتنا اليوم استفسارات كثيرة من هذا البريد. حاول مجدداً غداً.', fail: 'تعذّر الإرسال. حاول مرة أخرى بعد قليل.', other: 'English', doc: 'استفسار — ZKJ VERSE' }
+    };
+    var q = new URLSearchParams(location.search);
+    var lang = q.get('lang');
+    if (lang !== 'ar' && lang !== 'en') { try { lang = localStorage.getItem('zkj-lang'); } catch (e) {} }
+    if (lang !== 'ar' && lang !== 'en') lang = /^ar/i.test(navigator.language || '') ? 'ar' : 'en';
+    function apply() {
+      var d = document.documentElement; d.lang = lang; d.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.title = T[lang].doc;
+      document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = T[lang][el.getAttribute('data-t')]; });
+      document.getElementById('lang').textContent = T[lang].other;
+    }
+    apply();
+    document.getElementById('lang').addEventListener('click', function () {
+      lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('zkj-lang', lang); } catch (e) {} apply(); msg('', false);
+    });
+    var work = (q.get('work') || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 80);
+    var form = document.getElementById('form');
+    form.work.value = work;
+    var m = document.getElementById('msg');
+    function msg(text, err) { m.textContent = text; m.className = 'msg' + (err ? ' err' : ''); }
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var name = form.name.value.trim(), email = form.email.value.trim();
+      if (name.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg(T[lang].invalid, true); return; }
+      var btn = form.querySelector('.send'); btn.disabled = true; btn.textContent = T[lang].sending; msg('', false);
+      var w = form.work.value.trim();
+      var body = {
+        name: name, email: email, country: form.country.value.trim(), business: 'ZKJ VERSE art',
+        message: (w ? 'Work: ' + w + '\n' : '') + form.message.value.trim(),
+        language: lang, page: location.origin + location.pathname + (w ? '?work=' + encodeURIComponent(w) : ''),
+        _gotcha: form._gotcha.value
+      };
+      fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { s: r.status, j: j }; }); })
+        .then(function (x) {
+          if (x.s === 200 && x.j.ok) { form.hidden = true; document.getElementById('done').hidden = false; window.scrollTo(0, 0); return; }
+          btn.disabled = false; btn.textContent = T[lang].send;
+          msg(x.s === 429 ? T[lang].many : x.s === 400 ? T[lang].invalid : T[lang].fail, true);
+        })
+        .catch(function () { btn.disabled = false; btn.textContent = T[lang].send; msg(T[lang].fail, true); });
+    });
+  })();
+  </script>
+</body>
+</html>
